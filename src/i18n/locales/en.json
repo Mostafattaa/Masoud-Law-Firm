@@ -1,0 +1,227 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "team": "Our Lawyers",
+    "contact": "Contact Us"
+  },
+  "team": {
+    "title": "Our Team",
+    "subtitle": "Our team comprises qualified legal professionals serving individuals and businesses through disciplined legal practice based on regulatory compliance, quality legal work, and building solutions that protect rights and support business growth",
+    "members": [
+      {
+        "name": "Masoud Faris Al-Dossary",
+        "role": "General Manager – Licensed Lawyer",
+        "image": "/masoud.webp",
+        "education": "Master of Laws (LL.M) – York University, Canada",
+        "memberships": "Member of the Saudi Bar Association",
+        "experience": "Licensed lawyer since 2015, founder of Masoud Faris Al-Dossary Law Firm in 2020. Extensive experience in managing commercial, labor, criminal, and personal status cases, contract drafting, and client representation in various litigation stages.",
+        "skills": [
+          "Commercial & Labor Cases",
+          "Criminal & Personal Status Cases",
+          "Contract Drafting & Review",
+          "Court Representation",
+          "Strategic Legal Consultation",
+          "Legal Dispute Management"
+        ],
+        "contact": "masoud@masouddlawfirm.com"
+      },
+      {
+        "name": "Aisha Abdulaziz Al-Sultan",
+        "role": "Licensed Lawyer",
+        "image": "/KSAW.webp",
+        "education": "Bachelor of Law",
+        "memberships": "Member of the Saudi Bar Association",
+        "experience": "Licensed lawyer with over four years of professional experience in legal practice. Manages cases with legal efficiency to ensure client rights protection and achieve the best possible outcomes.",
+        "skills": [
+          "Legal Consultation",
+          "Mediation & Settlement",
+          "General Court Representation",
+          "Endowment Deed Drafting",
+          "Central Attribution Documentation",
+          "Diverse Case Management"
+        ],
+        "contact": "0547714297 - a.a.alsultan@masouddlawfirm.com"
+      },
+      {
+        "name": "Noura Yousef Buhamidah",
+        "role": "Licensed Lawyer – Member of the Saudi Bar Association",
+        "image": "/KSAW.webp",
+        "education": "Master of Private Law",
+        "memberships": "Member of the Saudi Bar Association",
+        "experience": "Licensed lawyer with a Master's degree in Private Law, possessing professional legal experience since 2021 in corporate governance preparation, board secretariat work, legal contract drafting, legal consultation, and litigation. Distinguished by providing practical legal solutions based on precise understanding of relevant regulations and client needs.",
+        "skills": [
+          "Corporate Governance Preparation",
+          "Board Secretariat Work",
+          "Legal Contract Drafting",
+          "Legal Consultation",
+          "Court Litigation",
+          "Practical Legal Solutions"
+        ],
+        "contact": "0595364645 - Nbuhamidah@masouddlawfirm.com"
+      },
+
+      {
+        "name": "Khalid bin Hussein Al-Issa",
+        "role": "Lawyer Under Licensing",
+        "image": "/khaled.webp",
+        "education": "Bachelor of Islamic Sharia",
+        "memberships": "Member of Masoud Faris Al-Dossary Law Firm",
+        "experience": "Holds a Bachelor's degree in Islamic Sharia with three years of practical experience in the legal field, including notarization work, preparation of legal deeds and documents, and participation in reconciliation and dispute settlement procedures. Works within an organized professional framework under the supervision of licensed lawyers, with a focus on procedural accuracy and quality of legal work.",
+        "skills": [
+          "Notarization Work",
+          "Preparation of Legal Deeds & Documents",
+          "Reconciliation & Dispute Settlement",
+          "Supervised Legal Practice",
+          "Procedural Accuracy",
+          "Quality Legal Work"
+        ],
+        "contact": "0546555665 - Kh-alessa@masouddlawfirm.com"
+      },
+      {
+        "name": "Mahmoud Adel Hussein Al-Khatib",
+        "role": "Legal Consultant & Lawyer Registered with the Egyptian Bar Association",
+        "image": "/mahmoud.webp",
+        "education": "Legal Consultant",
+        "memberships": "Lawyer Registered with the Egyptian Bar Association",
+        "experience": "Legal consultant with professional experience since 2017 in providing specialized legal support, including drafting contracts and agreements, preparing legal memoranda and objection briefs (appeals and cassation), and representing criminal, labor, and commercial cases. Also possesses experience in real estate documentation and power of attorney issuance, relying on precise analysis of legal texts and providing systematic solutions that protect client rights and support business stability.",
+        "skills": [
+          "Contract & Agreement Drafting",
+          "Legal Memoranda & Objection Briefs",
+          "Criminal, Labor & Commercial Cases",
+          "Real Estate Documentation & Power of Attorney",
+          "Precise Legal Text Analysis",
+          "Specialized Systematic Solutions"
+        ],
+        "contact": "0568688921 - Mahmoud.Alkhateeb@masouddlawfirm.com"
+      },
+      {
+        "name": "Khawla Ahmed Al-Mansaf",
+        "role": "Trainee Lawyer",
+        "image": "/KSAW.webp",
+        "education": "Bachelor of Law with Honors",
+        "experience": "Over four years of experience in legal representation for individuals and companies before courts and government departments, company formation, dissolution and liquidation, communication with foreign clients (individuals and companies), drafting contracts and agreements, updating real estate deeds, writing claim sheets and objections to judgments, and providing legal advice.",
+        "skills": [
+          "Legal Representation for Individuals & Companies Before Courts & Government Departments",
+          "Company Formation, Dissolution & Liquidation",
+          "Communication with Foreign Clients (Individuals & Companies)",
+          "Contract & Agreement Drafting",
+          "Real Estate Deed Updates",
+          "Claim Sheets & Objections to Judgments",
+          "Providing Legal Advice"
+        ],
+        "contact": "0539084005"
+      },
+      {
+        "name": "Nafla Al-Dossary",
+        "role": "Trainee Lawyer",
+        "image": "/KSAW.webp",
+        "education": "Bachelor of Law, King Faisal University – First Class Honors",
+        "experience": "My legal expertise includes:",
+        "skills": [
+          "Updating and modifying real estate deeds",
+          "Executing legal transactions via government platforms.",
+          "Preparing and drafting claim sheets and legal memoranda.",
+          "Analyzing documents and contracts to ensure compliance with legal regulations.",
+          "Working on commercial and labor cases."
+        ],
+        "contact": "0539084005 - Nafla@masouddlawfirm.com"
+      },
+
+      {
+        "name": "Noura Al-Dossary",
+        "role": "Trainee Lawyer",
+        "image": "/KSAW.webp",
+        "education": "Bachelor of Islamic Sharia",
+        "memberships": "Member of the Saudi Bar Association",
+        "experience": "Legal trainee with a Bachelor's degree in Islamic Sharia with First Class Honors, expert in preparing and drafting claim sheets, objections and legal memoranda, analyzing contracts and documents, expert in labor cases and personal status matters.",
+        "skills": [
+          "Preparation & Drafting of Claims, Objections & Legal Memos",
+          "Contract & Document Analysis",
+          "Labor Cases & Personal Status Matters",
+          "Notarization Work"
+        ],
+        "contact": "0539084005 - Norah@masouddlawfirm.com"
+      },
+
+      {
+        "name": "Rawabi Al-Otaibi",
+        "role": "Trainee Lawyer",
+        "image": "/KSAW.webp",
+        "education": "Bachelor of Law – First Class Honors",
+        "experience": "Legal trainee with a Bachelor's degree in Law with First Class Honors, works on analyzing regulatory texts, drafting and reviewing contracts, characterizing cases across various branches, participating in preparing supporting legal work, in addition to supporting legal project management and corporate governance work.",
+        "skills": [
+          "Regulatory Text Analysis",
+          "Contract Drafting & Review",
+          "Case Characterization Across Various Branches",
+          "Supporting Legal Work Preparation",
+          "Legal Project Management & Corporate Governance Support"
+        ],
+        "contact": "0539084005 - RAlotaibi@masouddlawfirm.com"
+      }
+    ]
+  },
+  "home": {
+    "welcome": "Welcome",
+    "subtitle": "Coming Soon...",
+    "heroOfficeName": "Masoud Faris Al-Dossary Law Firm",
+    "heroText": "Ready to assist you in solving any legal problems",
+    "heroHighlight": "legal problems",
+    "aboutTitle": "About Us",
+    "aboutDesc": "Coming Soon...",
+    "aboutMission": "An integrated law firm providing specialized legal and advisory services within the Kingdom of Saudi Arabia, operating according to a professional institutional approach focused on protecting rights and managing cases with legal efficiency",
+    "expYearsLabel": "Years Experience",
+    "successCasesLabel": "Successful Cases",
+    "servicesTitle": "Our Services",
+    "servicesDesc": "We provide a comprehensive range of specialized legal services",
+    "servicesList": [
+      "Litigation and representation of companies and individuals before commercial, general, and labor courts",
+      "Sharia, Legal, and Judicial Consultations",
+      "Company Formation, Merger, Liquidation, and Restructuring",
+      "Real Estate, Civil, and Commercial Cases",
+      "Commercial Paper and Financial Disputes",
+      "Legal Support for Businessmen and Companies",
+      "Drafting and Reviewing Contracts",
+      "Estate Valuation, Inventory, and Inheritance Claims",
+      "Execution and Execution Disputes",
+      "Notary Services: Conveyance, Power of Attorney, Financial Declarations",
+      "Arbitration"
+    ],
+    "contactTitle": "Contact Us",
+    "contactDesc": "Coming Soon..."
+  },
+  "footer": {
+    "firmName": "Masoud Law Firm",
+    "description": "A law firm specialized in providing professional legal services in Saudi Arabia",
+    "followUs": "Follow Us",
+    "location": "Masoud Law Firm",
+    "copyright": "All Rights Reserved - Masoudd Law Firm"
+  },
+  "qr": {
+    "title": "Follow Our Social Media Accounts",
+    "subtitle": "Join our community and follow our accounts"
+  },
+  "whyus": {
+    "title": "Why Us?",
+    "subtitle": "Our values distinguish us in legal services",
+    "items": [
+      {
+        "title": "Trust & Integrity",
+        "desc": "We adhere to the highest standards of transparency"
+      },
+      {
+        "title": "Expert Consultation",
+        "desc": "We provide carefully studied legal solutions"
+      },
+      {
+        "title": "Privacy & Confidentiality",
+        "desc": "We ensure complete confidentiality of your data"
+      },
+      {
+        "title": "Strategic Partnership",
+        "desc": "We act as a legal partner for your success"
+      }
+    ]
+  }
+}
