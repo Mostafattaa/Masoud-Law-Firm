@@ -3,7 +3,8 @@ import {
   EnvelopeIcon,
   PhoneIcon,
 } from "@heroicons/react/24/outline";
-import { FaWhatsapp, FaInstagram, FaTiktok, FaGlobe } from "react-icons/fa";
+import { FaWhatsapp, FaTiktok, FaGlobe } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 import { IoIosMail } from "react-icons/io";
 import { useTranslation } from "react-i18next";
 import { useNavigate, useLocation } from "react-router-dom";
@@ -146,14 +147,14 @@ const Footer = () => {
               <a
                 href="#"
                 className="hover:text-[#5b461a] transition-colors"
-                aria-label="Instagram"
+                aria-label="X (Twitter)"
               >
-                <FaInstagram />
+                <FaXTwitter />
               </a>
               <a
-                href="#"
+                href="mailto:support@masouddlawfirm.com"
                 className="hover:text-[#5b461a] transition-colors"
-                aria-label="Twitter"
+                aria-label="Email"
               >
                 <IoIosMail />
               </a>
@@ -196,8 +197,8 @@ const Footer = () => {
 
               <div className="flex items-center gap-1.5">
                 <PhoneIcon className="h-3.5 w-3.5" />
-                <a 
-                  href="tel:00966539084005" 
+                <a
+                  href="tel:00966539084005"
                   className="hover:underline"
                   dir="ltr"
                 >

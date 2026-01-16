@@ -1,4 +1,5 @@
-import { FaInstagram, FaGlobe, FaMapMarkerAlt, FaPhone, FaWhatsapp } from "react-icons/fa";
+import { FaGlobe, FaMapMarkerAlt, FaPhone, FaWhatsapp } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 import { IoIosMail } from "react-icons/io";
 import { useTranslation } from "react-i18next";
 import SEO from "../components/SEO";
@@ -7,29 +8,28 @@ const Qr = () => {
   const { t } = useTranslation();
 
   return (
-    <div 
+    <div
       className="min-h-screen flex items-center justify-center p-6 animate-fadeIn relative"
       style={{
-        backgroundImage: 'url(/hero1.webp)',
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
-        backgroundRepeat: 'no-repeat'
+        backgroundImage: "url(/hero1.webp)",
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+        backgroundRepeat: "no-repeat",
       }}
     >
       {/* Black Overlay */}
       <div className="absolute inset-0 bg-black/70"></div>
 
       <SEO
-        description="تابع مكتب مسعود للمحاماة على وسائل التواصل الاجتماعي للحصول على آخر الأخبار القانونية والاستشارات والتحديثات القانونية. تواصل معنا عبر فيسبوك، إنستغرام، تويتر، تيك توك أو البريد الإلكتروني للحصول على استشارة قانونية فورية"
-        descriptionEn="Follow Masoud Law Firm on social media for the latest legal news, consultations, and updates. Contact us via Facebook, Instagram, Twitter, TikTok, or email for immediate legal consultation"
-        keywords="تواصل معنا, مكتب مسعود للمحاماة تواصل, حسابات التواصل الاجتماعي محامي, محامي السعودية تواصل, استشارات قانونية أونلاين, استشارة قانونية فورية, فيسبوك محامي, إنستغرام محامي, تويتر محامي, تيك توك محامي, بريد إلكتروني محامي, رقم محامي السعودية"
-        keywordsEn="contact us, Masoudd Law Firm contact, lawyer social media accounts, Saudi Arabia lawyer contact, online legal consultation, instant legal advice, lawyer Facebook, lawyer Instagram, lawyer Twitter, lawyer TikTok, lawyer email, Saudi Arabia lawyer phone number"
+        description="تابع مكتب مسعود للمحاماة على وسائل التواصل الاجتماعي للحصول على آخر الأخبار القانونية والاستشارات والتحديثات القانونية. تواصل معنا عبر فيسبوك، إكس، تويتر، تيك توك أو البريد الإلكتروني للحصول على استشارة قانونية فورية"
+        descriptionEn="Follow Masoud Law Firm on social media for the latest legal news, consultations, and updates. Contact us via Facebook, X, Twitter, TikTok, or email for immediate legal consultation"
+        keywords="تواصل معنا, مكتب مسعود للمحاماة تواصل, حسابات التواصل الاجتماعي محامي, محامي السعودية تواصل, استشارات قانونية أونلاين, استشارة قانونية فورية, فيسبوك محامي, إكس محامي, تويتر محامي, تيك توك محامي, بريد إلكتروني محامي, رقم محامي السعودية"
+        keywordsEn="contact us, Masoudd Law Firm contact, lawyer social media accounts, Saudi Arabia lawyer contact, online legal consultation, instant legal advice, lawyer Facebook, lawyer X, lawyer Twitter, lawyer TikTok, lawyer email, Saudi Arabia lawyer phone number"
         canonicalUrl="/qr"
       />
 
       {/* Main Container - Two Cards Side by Side */}
       <div className="relative z-10 w-full max-w-4xl flex flex-col md:flex-row gap-6 animate-fadeIn">
-        
         {/* Left Card - Social Links */}
         <div className="flex-1 bg-white/10 backdrop-blur-lg border border-white/20 rounded-3xl p-8 flex flex-col items-center shadow-2xl">
           {/* Logo */}
@@ -46,9 +46,7 @@ const Qr = () => {
             <h1 className="text-2xl font-bold text-white mb-2 tracking-wide">
               {t("qr.title")}
             </h1>
-            <p className="text-white/90 text-sm">
-              {t("qr.subtitle")}
-            </p>
+            <p className="text-white/90 text-sm">{t("qr.subtitle")}</p>
           </div>
 
           {/* Social Icons */}
@@ -73,24 +71,22 @@ const Qr = () => {
               <FaGlobe />
             </a>
 
-           
-
-            <a 
-              href="mailto:support@masouddlawfirm.com" 
+            <a
+              href="mailto:support@masouddlawfirm.com"
               className="text-[#b29352] hover:text-white transition-colors duration-300 hover:scale-110 transform"
               aria-label="Email"
             >
               <IoIosMail />
             </a>
-            <a 
-              href="#" 
+            <a
+              href="#"
               className="text-[#b29352] hover:text-white transition-colors duration-300 hover:scale-110 transform"
-              aria-label="Instagram"
+              aria-label="X (Twitter)"
             >
-              <FaInstagram />
+              <FaXTwitter />
             </a>
-            <a 
-              href="https://wa.me/966547714297" 
+            <a
+              href="https://wa.me/966547714297"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#b29352] hover:text-white transition-colors duration-300 hover:scale-110 transform"
@@ -98,8 +94,6 @@ const Qr = () => {
             >
               <FaWhatsapp />
             </a>
-
-           
           </div>
 
           {/* Footer Text */}
@@ -121,7 +115,7 @@ const Qr = () => {
           <p className="text-white/80 text-sm mb-6 text-center">
             Scan to visit our website
           </p>
-          
+
           {/* QR Code */}
           <div className="w-56 h-56 bg-white rounded-2xl p-1 shadow-xl">
             <img
@@ -135,7 +129,6 @@ const Qr = () => {
             www.masouddlawfirm.com
           </p>
         </div>
-
       </div>
     </div>
   );

@@ -7,7 +7,7 @@
     "contact": "Contact Us"
   },
   "team": {
-    "title": "Our Team",
+    "title": "Our Lawyers",
     "subtitle": "Our team comprises qualified legal professionals serving individuals and businesses through disciplined legal practice based on regulatory compliance, quality legal work, and building solutions that protect rights and support business growth",
     "members": [
       {
@@ -33,14 +33,16 @@
         "image": "/KSAW.webp",
         "education": "Bachelor of Law",
         "memberships": "Member of the Saudi Bar Association",
-        "experience": "Licensed lawyer with over four years of professional experience in legal practice. Manages cases with legal efficiency to ensure client rights protection and achieve the best possible outcomes.",
+        "experience": "With at least five years of experience, she is dedicated to protecting client rights, attending investigation sessions at police stations and the Public Prosecution, and representing clients in court.",
         "skills": [
           "Legal Consultation",
           "Mediation & Settlement",
           "General Court Representation",
           "Endowment Deed Drafting",
           "Central Attribution Documentation",
-          "Diverse Case Management"
+          "Diverse Case Management",
+          "Drafting Work Organization Regulations",
+          "Conducting Labor Investigations"
         ],
         "contact": "0547714297 - a.a.alsultan@masouddlawfirm.com"
       },
@@ -175,6 +177,7 @@
     "successCasesLabel": "Successful Cases",
     "servicesTitle": "Our Services",
     "servicesDesc": "We provide a comprehensive range of specialized legal services",
+    "servicesLongDesc": "Our professional staff is highly experienced in providing these services with the highest quality, excellence, and complete confidentiality.",
     "servicesList": [
       "Litigation and representation of companies and individuals before commercial, general, and labor courts",
       "Sharia, Legal, and Judicial Consultations",
@@ -186,10 +189,17 @@
       "Estate Valuation, Inventory, and Inheritance Claims",
       "Execution and Execution Disputes",
       "Notary Services: Conveyance, Power of Attorney, Financial Declarations",
-      "Arbitration"
+      "Arbitration",
+      "Mediation and Amicable Settlement",
+      "Administrative Judiciary and Real Estate Disputes",
+      "Representation before Commercial, Civil, Labor, Criminal, and Personal Status Courts"
     ],
     "contactTitle": "Contact Us",
-    "contactDesc": "Coming Soon..."
+    "contactDesc": "Coming Soon...",
+    "viewAllServices": "View All Services",
+    "showLess": "Show Less",
+    "moreThan10Note": "More than 10 integrated legal services",
+    "servicecount": "Services"
   },
   "footer": {
     "firmName": "Masoud Law Firm",

@@ -10,7 +10,7 @@ const About = () => {
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Image Block - First in JSX: Left in LTR, Right in RTL */}
-          <div className="w-full h-[400px] md:h-[500px] rounded-2xl overflow-hidden shadow-2xl">
+          <div className="w-full h-[400px] md:h-[500px] rounded-2xl overflow-hidden shadow-xl">
             <div dir="ltr" className="h-full w-full">
               <Carousel
                 className="h-full w-full"
@@ -80,7 +80,7 @@ const About = () => {
             <Typography className="text-lg text-gray-600 leading-relaxed  border-l-4 border-primary pl-4 rtl:border-l-0 rtl:border-r-4 rtl:pl-0 rtl:pr-4">
               {t("home.aboutMission")}
             </Typography>
-            <Typography className="text-gray-600 italic">
+            <Typography className="text-gray-600 ">
               {t("footer.description")}
             </Typography>
             {/* <div className="grid grid-cols-2 gap-4 pt-4">
