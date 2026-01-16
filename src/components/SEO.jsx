@@ -138,7 +138,6 @@ const SEO = ({
     sameAs: [
       "https://twitter.com/masouddlawfirm",
       "https://www.linkedin.com/company/masouddlawfirm",
-      "https://www.instagram.com/masouddlawfirm",
       "https://api.whatsapp.com/send?phone=966539084005",
     ],
     priceRange: "$$",
