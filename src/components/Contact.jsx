@@ -4,7 +4,7 @@ import {
   EnvelopeIcon,
   PhoneIcon,
 } from "@heroicons/react/24/outline";
-import { FaWhatsapp, FaTiktok, FaGlobe } from "react-icons/fa";
+import { FaWhatsapp, FaGlobe } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { IoIosMail } from "react-icons/io";
 
@@ -92,7 +92,7 @@ const Contact = () => {
               </h4>
               <div className="flex gap-4">
                 <a
-                  href="https://www.masouddlawfirm.com"
+                  href="https://masouddlawfirm.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-white/10 p-3 rounded-full hover:bg-white hover:text-[#b29352] transition-all"
@@ -112,12 +112,7 @@ const Contact = () => {
                 >
                   <IoIosMail className="w-5 h-5" />
                 </a>
-                <a
-                  href="#"
-                  className="bg-white/10 p-3 rounded-full hover:bg-white hover:text-[#b29352] transition-all"
-                >
-                  <FaTiktok className="w-5 h-5" />
-                </a>
+                
               </div>
             </div>
           </div>

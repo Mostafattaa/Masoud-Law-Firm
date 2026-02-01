@@ -18,10 +18,13 @@ const SEO = ({
 
   // Base URLs
   const domain = "https://masouddlawfirm.com";
-  // Ensure canonicalUrl doesn't have trailing slash issues if needed, but usually simple string concat is fine
+  // Ensure canonicalUrl doesn't have trailing slash issues, always use non-www
   const currentUrl = canonicalUrl
-    ? `${domain}${canonicalUrl}`
+    ? `${domain}${canonicalUrl.startsWith("/") ? canonicalUrl : "/" + canonicalUrl}`
     : `${domain}${currentPath === "/" ? "" : currentPath}`;
+
+  // Remove potential trailing slash from currentUrl for consistency with sitemap
+  const sanitizedUrl = currentUrl.replace(/\/$/, "");
 
   // Site Identifiers
   const siteNameAr = "مكتب مسعود فارس الدوسري للمحاماة";
@@ -56,16 +59,8 @@ const SEO = ({
   let pageTitle = "";
 
   if (currentPath === "/") {
-    // Force specific Homepage titles as per requirement
-    pageTitle = isArabic ? `الرئيسية | ${siteNameAr}` : `Home | ${siteNameEn}`;
-
-    // Overriding Homepage title to be more descriptive if desired, but "Home | Brand" is standard.
-    // User asked for "Correct title format for Homepage".
-    // Usually: "Brand | Keywords" or just "Brand".
-    // Let's use: "Brand | Tagline"
-    pageTitle = isArabic
-      ? `${siteNameAr} | خيارك القانوني الأول في السعودية`
-      : `${siteNameEn} | Top Legal Choice in Saudi Arabia`;
+    // User specifically requested this bilingual title for the homepage
+    pageTitle = "Masoud Law Firm | مكتب مسعود فارس الدوسري للمحاماة";
   } else {
     let sectionTitle = "";
     if (currentPath.includes("about"))
@@ -172,18 +167,23 @@ const SEO = ({
   };
 
   return (
-    <Helmet>
+    <Helmet
+      htmlAttributes={{
+        lang: isArabic ? "ar" : "en",
+        dir: isArabic ? "rtl" : "ltr",
+      }}
+    >
       {/* 1. Standard Meta Tags */}
       <title>{pageTitle}</title>
       <meta name="title" content={pageTitle} />
       <meta name="description" content={currentDescription} />
       <meta name="keywords" content={currentKeywords} />
-      <link rel="canonical" href={currentUrl} />
+      <link rel="canonical" href={sanitizedUrl} />
       {/* 2. Open Graph */}
       <meta property="og:site_name" content={officialNameCombined} />{" "}
       {/* Force full name here */}
       <meta property="og:type" content={ogType} />
-      <meta property="og:url" content={currentUrl} />
+      <meta property="og:url" content={sanitizedUrl} />
       <meta property="og:title" content={pageTitle} />
       <meta property="og:description" content={currentDescription} />
       <meta property="og:image" content={ogImage} />
@@ -198,14 +198,8 @@ const SEO = ({
       <meta name="twitter:title" content={pageTitle} />
       <meta name="twitter:description" content={currentDescription} />
       <meta name="twitter:image" content={ogImage} />
-      {/* 4. Alternate Languages */}
-      <link rel="alternate" hreflang="ar" href={`${domain}${currentPath}`} />
-      <link rel="alternate" hreflang="en" href={`${domain}${currentPath}`} />
-      <link
-        rel="alternate"
-        hreflang="x-default"
-        href={`${domain}${currentPath}`}
-      />
+      {/* 4. Alternate Languages - Currently using same URL, so we omit hreflang to avoid "Duplicate" errors in GSC */}
+      {/* If subdirectories are added later, these should be restored with proper paths like /ar/path and /en/path */}
       {/* 5. Robots & Geo */}
       <meta name="robots" content="index, follow" />
       <meta name="geo.region" content="SA" />

@@ -17,14 +17,10 @@ const Hero = () => {
       <div className="absolute inset-0 grid h-full w-full items-center bg-black/65 z-10">
         <div className="w-full text-center px-4">
           {/* Office Name in Gold with 3D Shiny Effect */}
-          <Typography
-            variant="h2"
-            className="mb-4 text-3xl md:text-4xl lg:text-5xl font-extrabold leading-[1.2] p-4 text-primary"
-            
-          >
+          <h1 className="mb-4 text-3xl md:text-4xl lg:text-5xl font-extrabold leading-[1.2] p-4 text-primary">
             {t("home.heroOfficeName")}
-          </Typography>
-          
+          </h1>
+
           {/* Existing Text - Made Smaller */}
           <Typography
             variant="h3"

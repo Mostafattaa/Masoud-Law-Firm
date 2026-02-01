@@ -14,7 +14,7 @@ const Footer = () => {
   const navigate = useNavigate();
   const location = useLocation();
   const isRTL = i18n.language === "ar";
-  const phoneNumber = "00966 53 908 4005";
+  const phoneNumber = "+966 53 908 4005";
 
   const handleLogoClick = (e) => {
     e.preventDefault();
@@ -136,7 +136,7 @@ const Footer = () => {
             <h3 className="text-xs font-semibold">{t("footer.followUs")}</h3>
             <div className="flex gap-3 text-lg">
               <a
-                href="https://www.masouddlawfirm.com"
+                href="https://masouddlawfirm.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-[#5b461a] transition-colors"

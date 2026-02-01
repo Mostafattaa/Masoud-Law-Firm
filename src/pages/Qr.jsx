@@ -62,7 +62,7 @@ const Qr = () => {
             </a>
 
             <a
-              href="https://www.masouddlawfirm.com"
+              href="https://masouddlawfirm.com"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#b29352] hover:text-white transition-colors duration-300 hover:scale-110 transform"
@@ -126,7 +126,7 @@ const Qr = () => {
           </div>
 
           <p className="text-white/70 text-xs mt-4 text-center">
-            www.masouddlawfirm.com
+            masouddlawfirm.com
           </p>
         </div>
       </div>
