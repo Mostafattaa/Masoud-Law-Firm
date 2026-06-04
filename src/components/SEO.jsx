@@ -50,9 +50,10 @@ const SEO = ({
     : descriptionEn || defaultDescEn;
 
   const currentKeywords = isArabic
-    ? keywords || "محامي, السعودية, مكتب محاماة, استشارت قانونية, شركات, عقارات"
+    ? keywords ||
+      "محامي, مكتب محاماة, السعودية, الأحساء, استشارات قانونية, محامي شركات, تأسيس شركات, قضايا تجارية, محامي عقارات, قضايا عقارية, صياغة عقود, محامي أحوال شخصية, محامي تركات, تقسيم ميراث, قضايا عمالية, محامي جنائي, التحكيم, التوثيق, القضاء الإداري, التنفيذ, الأوراق التجارية, الوساطة, مكتب محاماة معتمد, استشارات قانونية مجانية, رقم محامي, أفضل محامي في السعودية"
     : keywordsEn ||
-      "Lawyer, Saudi Arabia, Law Firm, Legal Consultation, Business, Real Estate";
+      "Lawyer, Law Firm, Saudi Arabia, Al Ahsa, Legal Consultation, Corporate Lawyer, Company Formation, Commercial Law, Real Estate Lawyer, Property Law, Contract Drafting, Inheritance Lawyer, Labor Law, Criminal Lawyer, Arbitration, Notary Services, Administrative Law, Execution, Commercial Papers, Financial Disputes, Mediation, Personal Status Law, Best Law Firm Saudi Arabia, Legal Advice SA, Hire a lawyer";
 
   // Title Construction
   // Logic: "Page Title | Site Name"
