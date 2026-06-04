@@ -86,7 +86,7 @@ const Qr = () => {
               <FaXTwitter />
             </a>
             <a
-              href="https://wa.me/966547714297"
+              href="https://wa.me/966539084005"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#b29352] hover:text-white transition-colors duration-300 hover:scale-110 transform"
